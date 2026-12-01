@@ -1,50 +1,71 @@
-# Olá, eu sou o Cleyton Dos Santos Ferreira 👋
+<div align="center">
 
-Estudante de **Sistemas de Informação** no Instituto Federal da Bahia (IFBA - Campus Feira de Santana) com foco em **Desenvolvimento Back-end**.
+# Olá, eu sou o Cleyton! 👋
+
+[![GitHub Badge](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cleytonsf)
+[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleytonferreira-ifba)
+[![Lattes Badge](https://img.shields.io/badge/-Lattes-2F5597?style=for-the-badge&logo=google-scholar&logoColor=white)](http://lattes.cnpq.br/7562322013289499)
+[![Email Badge](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cleytondossantosferreira0@gmail.com)
+
+</div>
+
+### Sobre mim
+
+| Apresentação | Destaque |
+| :--- | :---: |
+| Estudante de **Sistemas de Informação no Instituto Federal da Bahia (IFBA)**, atualmente no 4º semestre.<br>Tenho foco em **Desenvolvimento Back-end** e interesse em **Computação Gráfica**, unindo base em <br>lógica de programação, orientação a objetos, bancos de dados e administração de sistemas Linux.<br><br>• 🎓 **Formação:** Bacharelado em Sistemas de Informação (IFBA) e Técnico pelo SENAC<br>• 💻 **Interesses:** Back-end, Arquitetura de Software, Automação e Computação Gráfica<br>• 📍 **Localização:** Feira de Santana - BA | ![Estatísticas do GitHub de Cleyton](https://github-readme-stats.vercel.app/api?username=cleytonsf&show_icons=true&theme=default) |
+
+### 💻 Linguagens & Tecnologias
+
+- **Linguagens principais:** Java, C, Bash
+<!-- **Outras vivências:** JavaScript, C#, Lua -->
+- **Banco de dados & Build:** PostgreSQL, Maven
+
+- **Sistemas & Infraestrutura:** Linux, Docker
+  
+- **Controle de versão:** Git, GitHub
+  
+- **Idiomas:** Português (Nativo), Inglês (Leitura técnica)
 
 ---
 
-### 🚀 Sobre Mim
-- 🎓 **Curso:** Bacharelado em Sistemas de Informação (IFBA)
-- 🌱 **Foco de Aprendizagem:** Desenvolvimento Back-end, Orientação a Objetos e Arquitetura de Software
-- 📍 **Localização:** Feira de Santana - BA, Brasil
+### 🚀 Projetos & Experiência
+
+#### 1. [Sistema de Gerenciamento de Oficina Mecânica](https://github.com/Projeto-LP2/Projeto-Oficina)
+> Aplicação desktop desenvolvida em equipe para controle de veículos e ordens de serviço (Disciplina de LP2 — IFBA).
+
+<details>
+<summary><b>Ver detalhes técnicos e arquitetura</b></summary>
+<br>
+
+- **Arquitetura em Camadas:** Aplicação de Programação Orientada a Objetos (POO) com separação clara de responsabilidades (`Controller`, `Model`, `Repository`, `View` e `Util`).
+- **Interface Gráfica:** Construção de telas dinâmicas utilizando os padrões **SDI** e **MDI** (`JInternalFrame` e `JTable`).
+- **Persistência & Automação:** Integração com **PostgreSQL** via Maven, incluindo a rotina `DatabaseSetup` para criação e verificação automática das tabelas SQL na inicialização.
+- **Segurança:** Isolamento de credenciais sensíveis através do template `application.properties.example` e configuração de `.gitignore`.
+
+</details>
 
 ---
 
-### 🛠️ Tecnologias e Habilidades
+#### 2. [DashboardMonitor](https://github.com/Projeto-SO/Projeto-DashboardMonitor)
+> Ferramenta CLI interativa para monitoramento em tempo real e administração centralizada de servidores Linux (Disciplina de SO — IFBA).
 
-- **Linguagens:** Java, C, Bash
-- **Bancos de Dados & Ferramentas:** PostgreSQL, Maven, Git, GitHub
-- **Sistemas:** Linux
+<details>
+<summary><b>Ver detalhes técnicos e funcionalidades</b></summary>
+<br>
+
+- **Dashboard em Tempo Real:** Monitoramento contínuo de sistema operacional, uptime, CPU, memória RAM, disco, conexões de rede, status de firewall/segurança (UFW/Fail2ban), contêineres Docker e processos ativos.
+- **Menu Administrativo:** Diagnósticos detalhados com exportação de relatórios em `.txt`, verificação de patches de segurança e gerenciamento de pacotes (`APT` e `Flatpak`).
+- **Alertas & Resiliência:** Sistema configurável de limites críticos (CPU, RAM e disco), suporte a flags CLI (`-d`/`--dashboard`, `-h`/`--help`) e instalação automática de dependências (`column`, `mpstat`, `ufw`, `fail2ban-client`, `curl`, `dig`).
+- **Boas Práticas:** Código estruturado com variáveis de ambiente padronizadas em caixa alta, indentação consistente e documentação inline.
+- **Colaboração:** Desenvolvido em parceria com Hitaro Ramos.
+
+</details>
 
 ---
 
-### 📁 Projetos em Destaque
+<div align="center">
 
-- **[Sistema de Gerenciamento de Oficina Mecânica](https://github.com/Projeto-LP2/Projeto-Oficina)**
-  Aplicação desktop desenvolvida em Java (Swing) aplicando conceitos de POO, arquiteturas SDI/MDI e integração com banco de dados PostgreSQL via Maven.
+> Em busca de oportunidades em **Desenvolvimento Back-end** (Estágio ou Júnior) e trocas de ideias sobre projetos de software e Computação Gráfica.
 
-- **[DashboardMonitor](https://github.com/Projeto-SO/Projeto-DashboardMonitor)**
-  Script interativo em Bash para monitoramento, diagnósticos e administração centralizada de servidores Linux.
-
----
-
-### 📫 Contacto
-
-- **E-mail:** [cleytondossantosferreira0@gmail.com](mailto:cleytondossantosferreira0@gmail.com)
-- **LinkedIn:** [cleytonferreira-ifba](http://www.linkedin.com/in/cleytonferreira-ifba)
-- **Currículo Lattes:** [Aceder ao Lattes](http://lattes.cnpq.br/7562322013289499)
-<!--
-**cleytonsf/cleytonsf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
