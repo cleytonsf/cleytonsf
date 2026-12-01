@@ -13,7 +13,7 @@
 
 | Apresentação | Destaque |
 | :--- | :---: |
-| Estudante de **Sistemas de Informação no Instituto Federal da Bahia (IFBA)**, atualmente no 4º semestre.<br>Tenho foco em **Desenvolvimento Back-end** e interesse em **Computação Gráfica**, unindo base em <br>lógica de programação, orientação a objetos, bancos de dados e administração de sistemas Linux.<br><br>• 🎓 **Formação:** Bacharelado em Sistemas de Informação (IFBA) e Técnico pelo SENAC<br>• 💻 **Interesses:** Back-end, Arquitetura de Software, Automação e Computação Gráfica<br>• 📍 **Localização:** Feira de Santana - BA | ![Estatísticas do GitHub de Cleyton](https://github-readme-stats.vercel.app/api?username=cleytonsf&show_icons=true&theme=default) |
+| Estudante de **Sistemas de Informação no Instituto Federal da Bahia (IFBA)**, atualmente no 4º semestre.<br>Tenho foco em **Desenvolvimento Back-end** e interesse em **Computação Gráfica**, unindo base em <br>lógica de programação, orientação a objetos, bancos de dados e administração de sistemas Linux.<br><br>• 🎓 **Formação:** Bacharelado em Sistemas de Informação (IFBA) e Técnico pelo SENAC<br>• 💻 **Interesses:** Back-end, Arquitetura de Software, Automação e Computação Gráfica<br>• 📍 **Localização:** Feira de Santana - BA | ![Minhas Tecnologias](https://skillicons.dev/icons?i=java,c,bash,linux,postgres,maven,git,github&perline=4) |
 
 ### 💻 Linguagens & Tecnologias
 
@@ -21,7 +21,7 @@
 <!-- **Outras vivências:** JavaScript, C#, Lua -->
 - **Banco de dados & Build:** PostgreSQL, Maven
 
-- **Sistemas & Infraestrutura:** Linux, Docker
+- **Sistemas & Infraestrutura:** Linux
   
 - **Controle de versão:** Git, GitHub
   
