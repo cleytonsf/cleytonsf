@@ -27,7 +27,7 @@
         • 📍 <strong>Localização:</strong> Feira de Santana - BA
       </td>
       <td align="center" width="320">
-        <img src="https://skillicons.dev/icons?i=java,c,bash,linux,postgres,maven,git,github&perline=4" alt="Minhas Tecnologias" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cleytonsf&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Linguagens mais usadas" />
       </td>
     </tr>
   </tbody>
