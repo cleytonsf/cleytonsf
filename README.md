@@ -59,6 +59,8 @@
 #### 1. [Sistema de Gerenciamento de Oficina Mecânica](https://github.com/Projeto-LP2/Projeto-Oficina)
 > Aplicação desktop desenvolvida em equipe para controle de veículos e ordens de serviço (Disciplina de LP2 — IFBA).
 
+`Java` • `Java Swing` • `POO` • `PostgreSQL` • `Maven` • `Git/GitHub`
+
 <details>
 <summary><b>Ver detalhes técnicos e arquitetura</b></summary>
 <br>
@@ -74,6 +76,8 @@
 
 #### 2. [DashboardMonitor](https://github.com/Projeto-SO/Projeto-DashboardMonitor)
 > Ferramenta CLI interativa para monitoramento em tempo real e administração centralizada de servidores Linux (Disciplina de SO — IFBA).
+
+`Bash` • `Linux` • `Systemd` • `UFW / Fail2ban` • `APT / Flatpak`
 
 <details>
 <summary><b>Ver detalhes técnicos e funcionalidades</b></summary>
