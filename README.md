@@ -11,9 +11,27 @@
 
 ### Sobre mim
 
-| Apresentação | Destaque |
-| :--- | :---: |
-| Estudante de **Sistemas de Informação no Instituto Federal da Bahia (IFBA)**, atualmente no 4º semestre. Tenho foco em **Desenvolvimento Back-end** e interesse em **Computação Gráfica**, unindo base em lógica de programação, orientação a objetos, bancos de dados e administração de sistemas Linux.<br><br>• 🎓 **Formação:** Bacharelado em Sistemas de Informação (IFBA) e Técnico pelo SENAC<br>• 💻 **Interesses:** Back-end, Arquitetura de Software, Automação e Computação Gráfica<br>• 📍 **Localização:** Feira de Santana - BA | ![Minhas Tecnologias](https://skillicons.dev/icons?i=java,c,bash,linux,postgres,maven,git,github&perline=4) |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Apresentação</th>
+      <th align="center">Destaque</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">
+        Estudante de <strong>Sistemas de Informação no Instituto Federal da Bahia (IFBA)</strong>, atualmente no 4º semestre. Tenho foco em <strong>Desenvolvimento Back-end</strong> e interesse em <strong>Computação Gráfica</strong>, unindo base em lógica de programação, orientação a objetos, bancos de dados e administração de sistemas Linux.<br><br>
+        • 🎓 <strong>Formação:</strong> Bacharelado em Sistemas de Informação (IFBA) e Técnico pelo SENAC<br>
+        • 💻 <strong>Interesses:</strong> Back-end, Arquitetura de Software, Automação e Computação Gráfica<br>
+        • 📍 <strong>Localização:</strong> Feira de Santana - BA
+      </td>
+      <td align="center" width="320">
+        <img src="https://skillicons.dev/icons?i=java,c,bash,linux,postgres,maven,git,github&perline=4" alt="Minhas Tecnologias" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### 💻 Linguagens & Tecnologias
 
